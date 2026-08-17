@@ -1,5 +1,20 @@
 # 📊 AI Data Analytics Platform
 
+
+> 🚀 **Live Demo:** https://ai-data-analytics-berylsurya.streamlit.app/
+
+
+> 💻 **GitHub:** https://github.com/BERYL-SURYA/AI-Data-Analytics-Platform
+
+
+
+# 📊 AI Data Analytics Platform
+
+> 🚀 **Live Demo:** https://ai-data-analytics-berylsurya.streamlit.app/
+
+> 💻 **GitHub:** https://github.com/BERYL-SURYA/AI-Data-Analytics-Platform
+
+An interactive business analytics platform built with Python, Pandas, Plotly, Streamlit, and machine learning.
 An interactive business analytics platform built with Python, Pandas, Plotly, Streamlit, and machine learning.
 
 The application allows users to upload sales data, explore business KPIs, interactively filter the dataset, visualize sales performance, generate revenue forecasts, evaluate forecasting performance, and download predictions.
